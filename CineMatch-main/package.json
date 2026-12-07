@@ -1,0 +1,23 @@
+{
+  "name": "cinematch-backend",
+  "version": "1.0.0",
+  "description": "API REST do CineMatch - DSW2",
+  "main": "backend/index.js",
+  "scripts": {
+    "start": "node backend/index.js",
+    "dev": "nodemon --legacy-watch --watch backend backend/index.js",
+    "check": "node --check backend/index.js && node --check backend/db.js && node --check backend/middleware/autenticacao.js && node --check backend/middleware/upload.js && node --check src/routes/usuarios.js && node --check src/routes/filmes.js && node --check src/routes/favoritos.js && node --check src/routes/avaliacoes.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.0.2",
+    "pg": "^8.23.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
